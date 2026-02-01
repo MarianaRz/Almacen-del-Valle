@@ -1,0 +1,368 @@
+{
+    "productos": [
+        {
+            "ID": 1,
+            "Nombre": "Coca-Cola",
+            "Marca": "Coca-Cola",
+            "Cantidad": 49,
+            "Precio": 150
+        },
+        {
+            "ID": 2,
+            "Nombre": "Pepsi",
+            "Marca": "PepsiCo",
+            "Cantidad": 40,
+            "Precio": 140
+        },
+        {
+            "ID": 3,
+            "Nombre": "Fanta",
+            "Marca": "Coca-Cola",
+            "Cantidad": 35,
+            "Precio": 145
+        },
+        {
+            "ID": 4,
+            "Nombre": "Agua Saborizada",
+            "Marca": "Aquarius",
+            "Cantidad": 60,
+            "Precio": 100
+        },
+        {
+            "ID": 5,
+            "Nombre": "Speed",
+            "Marca": "Speed Unlimited",
+            "Cantidad": 25,
+            "Precio": 180
+        },
+        {
+            "ID": 6,
+            "Nombre": "Alfajor Jorgito",
+            "Marca": "Jorgito",
+            "Cantidad": 100,
+            "Precio": 50
+        },
+        {
+            "ID": 7,
+            "Nombre": "Papas Lays",
+            "Marca": "PepsiCo",
+            "Cantidad": 44,
+            "Precio": 250
+        },
+        {
+            "ID": 8,
+            "Nombre": "Galletitas Oreo",
+            "Marca": "Mondelez",
+            "Cantidad": 60,
+            "Precio": 180
+        },
+        {
+            "ID": 9,
+            "Nombre": "Gomitas Mogul",
+            "Marca": "Arcor",
+            "Cantidad": 75,
+            "Precio": 120
+        },
+        {
+            "ID": 10,
+            "Nombre": "Chocolatada Cindor",
+            "Marca": "La Serenísima",
+            "Cantidad": 35,
+            "Precio": 130
+        },
+        {
+            "ID": 11,
+            "Nombre": "Palitos salados",
+            "Marca": "Pehuamar",
+            "Cantidad": 50,
+            "Precio": 100
+        },
+        {
+            "ID": 12,
+            "Nombre": "Chicle Bubbaloo",
+            "Marca": "Arcor",
+            "Cantidad": 200,
+            "Precio": 20
+        },
+        {
+            "ID": 13,
+            "Nombre": "Vauquita",
+            "Marca": "Georgalos",
+            "Cantidad": 60,
+            "Precio": 90
+        },
+        {
+            "ID": 14,
+            "Nombre": "Chupetín Pico Dulce",
+            "Marca": "Arcor",
+            "Cantidad": 160,
+            "Precio": 50
+        },
+        {
+            "ID": 15,
+            "Nombre": "Bon o Bon",
+            "Marca": "Arcor",
+            "Cantidad": 90,
+            "Precio": 100
+        },
+        {
+            "ID": 16,
+            "Nombre": "Gaseosa Manaos",
+            "Marca": "Refres Now",
+            "Cantidad": 80,
+            "Precio": 110
+        },
+        {
+            "ID": 17,
+            "Nombre": "Jugo Cepita",
+            "Marca": "Coca-Cola",
+            "Cantidad": 40,
+            "Precio": 120
+        },
+        {
+            "ID": 18,
+            "Nombre": "Caramelos Media Hora",
+            "Marca": "Arcor",
+            "Cantidad": 300,
+            "Precio": 10
+        },
+        {
+            "ID": 19,
+            "Nombre": "Tita",
+            "Marca": "Terrabusi",
+            "Cantidad": 70,
+            "Precio": 90
+        },
+        {
+            "ID": 20,
+            "Nombre": "Rhodesia",
+            "Marca": "Terrabusi",
+            "Cantidad": 70,
+            "Precio": 90
+        }
+    ],
+    "proveedores": [
+        {
+            "ID": 1,
+            "Nombre": "Distribuidora Bebidas Norte",
+            "Producto": "Pepsi",
+            "Marca": "PepsiCo",
+            "Telefono": "1134567890"
+        },
+        {
+            "ID": 2,
+            "Nombre": "Nestlé Mayorista",
+            "Producto": "Agua Villavicencio",
+            "Marca": "Nestlé",
+            "Telefono": "1145678901"
+        },
+        {
+            "ID": 3,
+            "Nombre": "Speed Express",
+            "Producto": "Speed",
+            "Marca": "Speed Unlimited",
+            "Telefono": "1156789012"
+        },
+        {
+            "ID": 4,
+            "Nombre": "Arcor Central",
+            "Producto": "Bon o Bon",
+            "Marca": "Arcor",
+            "Telefono": "1167890123"
+        },
+        {
+            "ID": 5,
+            "Nombre": "Kiosco del Centro",
+            "Producto": "Alfajor Jorgito",
+            "Marca": "Jorgito",
+            "Telefono": "1178901234"
+        },
+        {
+            "ID": 6,
+            "Nombre": "Chocolates Georgalos",
+            "Producto": "Vauquita",
+            "Marca": "Georgalos",
+            "Telefono": "1189012345"
+        },
+        {
+            "ID": 7,
+            "Nombre": "Refres Now S.A.",
+            "Producto": "Gaseosa Manaos",
+            "Marca": "Refres Now",
+            "Telefono": "1190123456"
+        },
+        {
+            "ID": 8,
+            "Nombre": "Distribuidora PepsiCo",
+            "Producto": "Papas Lays",
+            "Marca": "PepsiCo",
+            "Telefono": "1123456789"
+        },
+        {
+            "ID": 9,
+            "Nombre": "La Serenísima Proveedores",
+            "Producto": "Chocolatada Cindor",
+            "Marca": "La Serenísima",
+            "Telefono": "1109876543"
+        },
+        {
+            "ID": 10,
+            "Nombre": "Mondelez Snacks",
+            "Producto": "Galletitas Oreo",
+            "Marca": "Mondelez",
+            "Telefono": "1133334444"
+        }
+    ],
+    "ventas": [
+        {
+            "ID": 1,
+            "productos": [
+                {
+                    "nombre": "Papas Lays",
+                    "cantidad": 2,
+                    "precio_unitario": 250
+                },
+                {
+                    "nombre": "Coca-Cola",
+                    "cantidad": 1,
+                    "precio_unitario": 150
+                }
+            ],
+            "total": 650
+        },
+        {
+            "ID": 2,
+            "productos": [
+                {
+                    "nombre": "Galletitas Oreo",
+                    "cantidad": 1,
+                    "precio_unitario": 180
+                },
+                {
+                    "nombre": "Chocolatada Cindor",
+                    "cantidad": 1,
+                    "precio_unitario": 130
+                }
+            ],
+            "total": 310
+        },
+        {
+            "ID": 3,
+            "productos": [
+                {
+                    "nombre": "Alfajor Jorgito",
+                    "cantidad": 2,
+                    "precio_unitario": 50
+                },
+                {
+                    "nombre": "Jugo Cepita",
+                    "cantidad": 1,
+                    "precio_unitario": 120
+                }
+            ],
+            "total": 220
+        },
+        {
+            "ID": 4,
+            "productos": [
+                {
+                    "nombre": "Chupetín Pico Dulce",
+                    "cantidad": 5,
+                    "precio_unitario": 50
+                }
+            ],
+            "total": 250
+        },
+        {
+            "ID": 5,
+            "productos": [
+                {
+                    "nombre": "Bon o Bon",
+                    "cantidad": 3,
+                    "precio_unitario": 100
+                },
+                {
+                    "nombre": "Vauquita",
+                    "cantidad": 2,
+                    "precio_unitario": 90
+                }
+            ],
+            "total": 480
+        },
+        {
+            "ID": 6,
+            "productos": [
+                {
+                    "nombre": "Tita",
+                    "cantidad": 2,
+                    "precio_unitario": 90
+                },
+                {
+                    "nombre": "Rhodesia",
+                    "cantidad": 2,
+                    "precio_unitario": 90
+                }
+            ],
+            "total": 360
+        },
+        {
+            "ID": 7,
+            "productos": [
+                {
+                    "nombre": "Caramelos Media Hora",
+                    "cantidad": 10,
+                    "precio_unitario": 10
+                }
+            ],
+            "total": 100
+        },
+        {
+            "ID": 8,
+            "productos": [
+                {
+                    "nombre": "Gomitas Mogul",
+                    "cantidad": 1,
+                    "precio_unitario": 120
+                },
+                {
+                    "nombre": "Chicle Bubbaloo",
+                    "cantidad": 2,
+                    "precio_unitario": 20
+                }
+            ],
+            "total": 160
+        },
+        {
+            "ID": 9,
+            "productos": [
+                {
+                    "nombre": "Speed",
+                    "cantidad": 1,
+                    "precio_unitario": 180
+                },
+                {
+                    "nombre": "Gaseosa Manaos",
+                    "cantidad": 1,
+                    "precio_unitario": 110
+                }
+            ],
+            "total": 290
+        },
+        {
+            "ID": 10,
+            "productos": [
+                {
+                    "nombre": "Pepsi",
+                    "cantidad": 1,
+                    "precio_unitario": 140
+                },
+                {
+                    "nombre": "Palitos salados",
+                    "cantidad": 1,
+                    "precio_unitario": 100
+                }
+            ],
+            "total": 240
+        }
+    ]
+}
